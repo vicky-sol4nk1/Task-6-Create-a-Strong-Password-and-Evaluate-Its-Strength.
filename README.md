@@ -22,6 +22,7 @@ PasswordMeter.com
 
 <img width="1322" height="394" alt="image" src="https://github.com/user-attachments/assets/531c04c9-4041-4c10-ac25-725d5059123a" />
 
+<img width="1469" height="647" alt="image" src="https://github.com/user-attachments/assets/749f7c99-7247-4472-b28b-459bfa16563c" />
 
 
 
