@@ -14,18 +14,6 @@ To understand how password complexity affects security by creating multiple pass
 PasswordMeter.com
 
 ---
-<img width="1240" height="461" alt="image" src="https://github.com/user-attachments/assets/8676d0db-d676-40c4-8174-f2f080248fc1" />
-
-<img width="1244" height="459" alt="image" src="https://github.com/user-attachments/assets/7a14c583-7dd4-4b5a-9e0a-c7dfa73618bb" />
-
-<img width="1496" height="733" alt="image" src="https://github.com/user-attachments/assets/1d0430ca-c32e-449d-b80e-6b0f6c071412" />
-
-<img width="1322" height="394" alt="image" src="https://github.com/user-attachments/assets/531c04c9-4041-4c10-ac25-725d5059123a" />
-
-<img width="1469" height="647" alt="image" src="https://github.com/user-attachments/assets/749f7c99-7247-4472-b28b-459bfa16563c" />
-
-
-
 
 
 ## 🔎 Step 1: Created Passwords with Different Complexity Levels
@@ -39,6 +27,16 @@ PasswordMeter.com
 | T9$kL@7q#X2m!P4   | 15     | Very High        | Very Strong     | Random, complex, hard to guess   |
 
 ---
+# testing with tools like PasswordMeter.com
+<img width="1240" height="461" alt="image" src="https://github.com/user-attachments/assets/8676d0db-d676-40c4-8174-f2f080248fc1" />
+
+<img width="1244" height="459" alt="image" src="https://github.com/user-attachments/assets/7a14c583-7dd4-4b5a-9e0a-c7dfa73618bb" />
+
+<img width="1496" height="733" alt="image" src="https://github.com/user-attachments/assets/1d0430ca-c32e-449d-b80e-6b0f6c071412" />
+
+<img width="1322" height="394" alt="image" src="https://github.com/user-attachments/assets/531c04c9-4041-4c10-ac25-725d5059123a" />
+
+<img width="1469" height="647" alt="image" src="https://github.com/user-attachments/assets/749f7c99-7247-4472-b28b-459bfa16563c" />
 
 ## 📊 Step 2: Evaluation Summary
 
