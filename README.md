@@ -11,9 +11,21 @@ To understand how password complexity affects security by creating multiple pass
 
 ## 🛠️ Tools Used
 
-* Online Password Strength Checker (e.g., Google Password Checker / PasswordMeter.com)
+PasswordMeter.com
 
 ---
+<img width="1240" height="461" alt="image" src="https://github.com/user-attachments/assets/8676d0db-d676-40c4-8174-f2f080248fc1" />
+
+<img width="1244" height="459" alt="image" src="https://github.com/user-attachments/assets/7a14c583-7dd4-4b5a-9e0a-c7dfa73618bb" />
+
+<img width="1496" height="733" alt="image" src="https://github.com/user-attachments/assets/1d0430ca-c32e-449d-b80e-6b0f6c071412" />
+
+<img width="1322" height="394" alt="image" src="https://github.com/user-attachments/assets/531c04c9-4041-4c10-ac25-725d5059123a" />
+
+
+
+
+
 
 ## 🔎 Step 1: Created Passwords with Different Complexity Levels
 
@@ -102,10 +114,3 @@ A simple password can be cracked in seconds, while a strong 16-character random 
 
 Creating a strong password requires a combination of length, character variety, and randomness. Testing passwords using strength checkers helps identify weaknesses. Implementing best practices significantly reduces the risk of unauthorized access.
 
----
-
-If you want, I can also:
-
-* Format this in **proper GitHub README markdown**
-* Add **screenshot instruction points**
-* Or convert it into a **PDF submission format**
